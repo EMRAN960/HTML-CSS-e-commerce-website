@@ -1,0 +1,660 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+#navigation{
+    background-image: linear-gradient(blue, rgb(96, 129, 163));
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#navigation > ul{
+    display: flex;
+    margin-right: 50px;
+}
+#navigation > ul > li{
+    list-style: none;
+    margin: 0px 5px;
+    margin-left: -5px;
+    padding: 15px 0px;
+}
+#navigation > ul > li > a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    border-right: 1px solid white;
+    padding: 15px 15px;
+    transition: 0.5s;
+}
+#navigation > ul > li:first-child > a{
+    border-left: 1px solid white;
+    padding-left: 15px;
+}
+#navigation > ul > li:hover > a{
+    background-color: rgb(99, 128, 157);
+}
+
+.logo{
+    width: 60px;
+    height: 60px;
+    color: white;
+    margin-left: 50px;
+}
+/* dropdown menu code start */
+
+.dropdownMenu{
+    opacity: 0;
+    visibility: hidden;
+    background-color: blue;
+    text-align: center;
+    margin-top: 15px;
+    width: 190px;
+    position: absolute;
+    transition: 0.5s;
+    box-shadow: 10px 10px 8px rgb(37, 36, 36);
+    transform: scaleY(0);
+    transform-origin: top;
+}
+.dropdownMenu > li{
+    list-style: none;
+    padding: 10px 0px;
+    border-bottom: 1px solid white;
+}
+.dropdownMenu > li:hover{
+    background-color:rgb(99, 128, 157) ;
+}
+.dropdownMenu > li:first-child{
+    border-top: 1px solid white;
+}
+.dropdownMenu > li > a{
+    text-decoration: none;
+    color: white;
+}
+#navigation > ul > li:hover > .dropdownMenu{
+    display: block;
+    opacity: 1;
+    visibility: visible;
+    transform: scaleY(1);
+}
+
+/* dropdown menu code end */
+
+/*hero area starts here */
+
+#main-header{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.074), rgba(0, 0, 0, 0.107)), url("image/banner.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center ;
+    text-align: center;
+    height: 90vh;
+}
+.header-container{
+    padding-top: 100px; 
+}
+.header-container > h1{
+    width: 500px;
+    margin: 20px auto;
+    background-color: rgba(53, 53, 184, 0.611);
+    font-size: 50px;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 20px;
+}
+.header-container > button{
+    font-size: 22px;
+    padding: 15px 25px;
+    margin-top: 20px;   
+    background-color: rgb(36, 36, 117);
+    color: white;
+    border-radius: 10px;
+    border: 4px solid green;
+    cursor: pointer;
+    transition: 0.5s;
+}
+.header-container > button:hover{
+    background-color: rgba(0, 0, 0, 0.353);
+}
+.socialicon > a{
+    color: white;
+    text-decoration: none;
+}
+.socialicon > a > i{
+    width: 50px;
+    height: 50px;
+    line-height: 1.6;
+    margin: 10px 5px;
+    font-size: 30px;
+    margin-top: 15px;
+    background-color: green;
+    padding: 5px;
+    border: 2px solid white;
+    border-radius: 50%;
+    transition: 0.5s;
+}
+.socialicon > a > i:hover{
+    background-color: rgba(36, 36, 117, 0.851);
+    border: 2px solid green;
+    transform: rotate(360deg);
+}
+
+/*hero area starts code end */
+
+/* first section start here */
+
+#first-sec{
+    background-color: white
+}
+
+#first-container{
+    width: 1000px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 0;
+}
+.learnprogramming{
+    width: 300px;
+    text-align: center;
+    padding: 30px 10px;
+    transition: 0.5s;
+}
+.learnprogramming > i{
+    font-size: 50px;
+}
+.learnprogramming > h2{
+    margin: 15px 0;
+}
+.learnprogramming:hover{
+    box-shadow: 3px 3px 10px gray;
+}
+.Web-Developer{
+    width: 300px;
+    text-align: center;
+    padding: 30px 10px;
+    transition: 0.5s;
+}
+.Web-Developer > i{
+    font-size: 50px;
+}
+.Web-Developer > h2{
+    margin: 15px 0;
+}
+.Web-Developer:hover{
+    box-shadow: 3px 3px 10px gray;
+}
+.Learn-Frelancing{
+    width: 300px;
+    text-align: center;
+    padding: 30px 10px;
+    transition: 0.5s;
+}
+.Learn-Frelancing > i{
+    font-size: 50px;
+}
+.Learn-Frelancing > h2{
+    margin: 15px 0;
+}
+.Learn-Frelancing:hover{
+    box-shadow: 3px 3px 10px gray;
+}
+
+/* first section code end */
+
+/* 2nd section area start */
+
+.smartareatitle{
+    width: 250px;
+    margin: auto;
+    position: relative;
+}
+
+.smartareatitle > h2{
+    font-size: 40px;
+    text-align: center;
+}
+.smartareatitle > h2::after {
+    content: '';
+    position: absolute;
+    width: 100px;
+    height: 5px;
+    background: rgb(113, 7, 7);
+    top: 61px;
+    left: 75px;
+}
+.smart-area{
+    width: 1000px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 0;
+}
+.image{
+    border: 15px solid burlywood;
+    border-radius: 5%;
+}
+.smart-area-text{
+    width: 500px;
+}
+.smart-area-text > h2{
+    margin: 20px 0;
+}
+.smart-area-text > h4{
+    margin-top: 50px;
+    color: rgb(113, 7, 7);
+}
+.smart-area-text > a{
+    text-decoration: none;
+    background-color: rgb(113, 7, 7);
+    color: white;
+    font-size: 30px;
+    padding: 10px 30px;
+    margin: 20px 0;
+    display: inline-block;
+    border-radius: 15px;
+    transition: 0.5s;
+}
+.smart-area-text > a:hover{
+    background-color: #420101;
+}
+/* 2nd section area end */
+
+/* 3rd section area code start */
+
+#third-section{
+    background-color: #fafafa;
+}
+
+.service-area-title{
+    text-align: center;
+    padding: 40px 0 60px 0;
+}
+.service-area-title > h2{
+    font-size: 40px;
+}
+.each-services-parent{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 20px;
+    padding: 20px 0;
+}    
+.services-area{
+    width: 1000px;
+    margin: auto;
+}
+.each-services{
+    background-color: aquamarine;
+    text-align: center;
+    padding: 30px 0;
+    border-radius: 10px;
+}
+.each-services:hover{
+    background-color: rgb(74, 203, 160);
+}
+.each-services > i{
+    font-size: 40px;
+    color: rgba(113, 7, 7, 0.871);
+}
+.each-services > h3{
+    margin: 15px 0;
+}
+
+/* 3rd section area code end */
+
+/* 4th section area code start */
+
+#fourth-section{
+    background-color: whitesmoke;
+}
+.pricing-area-container{
+    width: 945px;
+    margin: auto;
+    padding-bottom: 100px;
+    text-align: center;
+    align-items: center;
+}
+.pricing-area-parent{
+    width: 945px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0;
+    text-align: center;
+    align-items: center;
+}   
+.pricing-title{
+    text-align: center;
+    font-size: 35px;
+    padding: 50px 0;
+}
+.single-card-image{
+    width: 300px;     
+}
+.single-card-image > img{
+    max-width: 100%;
+}
+.single-card{
+    width: 300px;
+    text-align: center;
+    box-shadow: 5px 5px 10px grey ;
+    margin: 20px 0;
+}
+.single-card > h3{
+    margin: 10px 0;
+    font-size: 25px;
+}
+.month-pricing{
+    border-top: 1px dashed grey;
+    border-bottom: 1px dashed grey;
+    padding: 10px 0;
+    margin: 10px 20px;
+}
+.month-pricing > .month-pricing-span1{
+    font-size: 25px;
+}
+.month-pricing > .month-pricing-span2{
+    color: grey;
+}
+.single-card > button{
+    background-color: rgb(113, 7, 7); 
+    color: white;
+    padding: 10px 40px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+.single-card > button:hover{
+    background-color: #83070700;
+    color:black
+}
+.single-card > a{
+    text-decoration: none;
+    margin: 15px 0;
+    display: inline-block;
+}
+/* 4th section area code end */
+
+/*Testimonisls section area code start */
+
+#five-section{
+    background-color: bisque;
+}
+.testimonial-container{
+    width: 1000px;
+    margin: auto;
+    padding-bottom: 100px;
+}
+.testimonial-title{
+    text-align: center;
+    padding: 50px 0;
+}
+.testimonial-title h2{
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+.testimonial-title h4{
+    color: grey;
+    letter-spacing: 0.3em;
+}
+.testo-singlecard-parent{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 25px;
+}
+.testo-singlecard{
+    display: flex;
+    background-color: white;
+    align-items:center;
+    padding: 20px 20px;
+    border-radius: 10px;
+}
+.testo-img-div{
+    width: 200px;
+    border-radius: 50%;
+    margin-right: 20px;
+}
+.testo-img-div > img{
+    width: 100%;
+    border-radius: 50%;
+    border: 1px solid red;
+}
+.testo-span{
+    font-size: 22px;
+    margin-bottom: 10px;
+    display: inline-block;
+}
+.testo-ratings{
+    color: #FF9529;
+    margin-top: 10px;
+}
+
+/*Testimonisls section area code end */
+
+/* parallax section area code start */
+
+#parallax-section{
+    background-image: url("image/parallax.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    padding: 80px 0;
+}
+.parallax-items-parent{
+    display: flex;
+    width: 1000px;
+    margin: auto;
+    justify-content: space-between;
+    text-align: center;
+    color: white;
+}
+.parallax-single-item i{
+    font-size: 40px;
+}
+.parallax-single-item h2{
+    font-size: 40px;
+    margin: 20px 0;
+}
+/* parallax section area code end */
+
+/* Blog section area code start */
+
+.blog-container{
+    width: 1000px;
+    margin: auto;
+    padding-bottom: 100px;
+}
+.blog-items-parent{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 25px;
+}
+.blog-image{
+    max-width: 100%;
+    height: 250px;
+    transition: 0.5s;
+}
+.blog-image-icon-div{
+    position: relative;
+    overflow: hidden;
+}
+.blog-icons{
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    display: grid;
+    place-content: center;
+    text-align: center;
+    color: white;
+    font-size: 22px;
+    opacity: 0;
+    transition: 0.5s;
+}
+.blog-image-icon-div:hover .blog-icons{
+    opacity: 1;
+    background-color: rgba(0, 0, 0, 0.188);
+}
+.blog-image-icon-div:hover .blog-image{
+    transform: scale(1.6);
+}
+.blog-icons i{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.single-item-text{
+    text-align: center;
+    margin: 10px 0;
+}
+.single-item-text p{
+    margin-top: 10px;
+    color: rgba(47, 45, 45, 0.799);
+}
+
+/* Blog section area code end */
+
+/* Contact section area code start */
+
+.contact-container{
+    width: 1000px;
+    margin: auto;
+    padding-bottom: 100px;
+
+}
+.form-parent{
+    width: 1000px;
+    background-color: #eaecf0;
+    display: flex;
+}
+.fullname-email-parent{
+    display: flex;
+}
+.fullname-email-parent input{
+    width: 210px;
+    height: 40px;
+    margin: 0 20px;
+    border: none;
+    padding: 0 10px;
+}
+.fullname-email-parent h4{
+    margin: 40px 20px 10px 20px;
+}
+.form-tag{
+    width: 600px;
+}
+.subject-input{
+    width: 485px;
+    height: 40px;
+    margin: 0 20px;
+    border: none;
+    padding: 0 10px;
+}
+.subject-input-text{
+    margin: 20px 20px 10px 20px;
+}
+.form-textarea{
+    width: 80%;
+    height: 100px;
+    border: none;
+    margin: 0 20px;
+    padding: 5px 10px;
+}
+.form-button{
+    background-color: #3252AF;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    margin: 20px 0 0 20px;
+}
+.form-address-parent{
+    display: flex;
+    padding-top: 50px;
+    justify-content: space-between;
+}
+.form-single-address{
+    text-align: center;
+}
+.form-single-address i{
+    background-color: #3252AF;
+    color: white;
+    padding: 20px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+.form-single-address span{
+    font-weight: bold;
+}
+
+/* Contact section area code end */
+
+/* footer section area code start */
+
+footer{
+    background-color: #3252AF;
+    color: grey;
+}
+
+.footer-container{
+    width: 1000px;
+    margin: auto;
+}
+.footer-singleItem-parent{
+    display: flex;
+    justify-content: space-between;
+}
+.footer-singleItem{
+    width: 220px;
+    overflow: hidden;
+}
+.footer-singleItem h3{
+    color: white;
+    margin: 50px 0 20px 0;
+}
+.footer-firstDiv-p1{
+    margin-bottom: 20px;
+}
+.footer-firstDiv-p2{
+    margin: 10px 0;
+}
+.footer-singleItem i{
+    color: white;
+}
+.footer-singleItem-parent .footer-singleItem:nth-child(2) p{
+    margin: 10px 0;
+}
+.footer-singleItem-parent .footer-singleItem:nth-child(3) p{
+    margin: 10px 0;
+}
+.footer-singleItem-parent .footer-singleItem:nth-child(4) p{
+    margin: 10px 0;
+}
+.footer-singleItem-parent .footer-singleItem:nth-child(4) a{
+    text-decoration: none;
+    color: brown;
+}
+.footer-menuitem ul{
+    display: flex;
+    justify-content: center;
+}
+.footer-menuitem ul li{
+    list-style-type: none;
+    margin: 20px;
+}
+.footer-menuitem ul li a{
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    color: grey;
+}
+.footer-menuitem p{
+    text-align: center;
+    padding-bottom: 20px;
+}
+.footer-menuitem span{
+    color: brown;
+}
+hr{
+    margin-top: 40px;   
+}
